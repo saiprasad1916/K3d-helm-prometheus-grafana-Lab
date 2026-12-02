@@ -1,0 +1,10 @@
+prometheus:
+  service:
+    type: NodePort
+    nodePort: 30080
+
+grafana:
+  adminPassword: "admin123"
+  service:
+    type: NodePort
+    nodePort: 30081
